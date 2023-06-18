@@ -17,6 +17,11 @@ IMPORTANT: The system can also be powered from a USB power supply. Be careful no
 
 ### Audio Module
 
+In addition to the parts mentioned on the shared DigiKey list you will need:
+- Raspberry Pi [Compute Module 4](https://www.raspberrypi.com/products/compute-module-4/)
+- Waveshare [CM4 Nano A](https://www.waveshare.com/wiki/CM4-NANO-A)
+- HiFiBerry [DAC+ ADC PRO](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc-pro/)
+
 ### Midi Module
 
 You have to decide for a variant for MIDI connectivity:
