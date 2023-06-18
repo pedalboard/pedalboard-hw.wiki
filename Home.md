@@ -1,4 +1,4 @@
-# Building instructions
+# Build instructions
 
 ## Getting the parts
 
