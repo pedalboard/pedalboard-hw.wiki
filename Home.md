@@ -15,6 +15,16 @@ Using cheap USB power supplies can be problematic, they might introduce some noi
 
 IMPORTANT: The system can also be powered from a USB power supply. Be careful not to use both together. When you want to connect the USB port, the Jumper J14 must be removed! Otherwise it might damage either of the power supplies or your computer! Please be careful!
 
+### Audio Module
+
+### Midi Module
+
+You have to decide for a variant for MIDI connectivity:
+
+* On-board [DIN-5](https://pedalboard.github.io/pedalboard-hw-site/Datasheets/MIDI_OUT.pdf) connectors J1, J2
+* On-board [3.5mm jack](https://pedalboard.github.io/pedalboard-hw-site/Datasheets/MIDI%20OUT%20J.pdf) connectors J16, J17
+* Off-board midi plugs of your choice wired to J15
+
 
 ## Tricky sections of the designs
 
