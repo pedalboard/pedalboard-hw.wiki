@@ -9,12 +9,11 @@ The design is very modular, you can just build the MIDI part of the pedal or jus
 
 ### Power supply
 
-Since the Power Supply I went a fully isolated DC-DC converter which is (also pretty expensive) but with that I can run the system with a wide range DC (I have a 9V power supply on my board)
+Since the Power Supply uses a fully isolated DC-DC converter (which is pretty expensive).  The [DC-DC converter](https://pedalboard.github.io/pedalboard-hw-site/Datasheets/PDQE15-Q24-S5-D.pdf) supports a wide range of input voltages between 9 and 36V.
 
-My experience with using cheap USB power supplies were not that great, they introduced some noise  to the audio signal path, which I definitely don’t want. With the power supply on my PCB I think I get most of the quality of the HiFi Berry DAC/ADC+.
+Using cheap USB power supplies can be problematic, they might introduce some noise to the audio signal path, which we want to avoid. With the power supply on the PCB you can get most of the audio quality of the HiFi Berry DAC/ADC+.
 
-The system can also be powered from a USB power supply. Be careful not to use both together. When you want to connect the USB port, the Jumper J14 must be removed! Otherwise it might damage either of the power supplies or your computer! Please be careful!
-
+IMPORTANT: The system can also be powered from a USB power supply. Be careful not to use both together. When you want to connect the USB port, the Jumper J14 must be removed! Otherwise it might damage either of the power supplies or your computer! Please be careful!
 
 
 ## Tricky sections of the designs
