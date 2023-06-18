@@ -41,11 +41,11 @@ The only tricky parts to solder are the RGB LEDs, because their footprint is pre
 
 
 ### USB Connection
-The other ( a bit unconventional ) design is the USB connection between the Pico and the CM4 carrier board:
+The other (a bit unconventional) design is the USB connection between the Pico and the CM4 carrier board:
 
-- On the Pico side I am using spring loaded pins to connect to the test contact pads on the bottom side of the Pico board
+- On the Pico side [spring loaded pins](https://pedalboard.github.io/pedalboard-hw-site/Datasheets/Pico%20USB%20TP.pdf) are connecting to the test contact pads on the bottom side of the Pico board
    ![pico-usb](https://github.com/pedalboard/pedalboard-hw/blob/main/img/pico-usb.png)
-- On the CM4 carrier board I am soldering a USB plug to standard pin headers.
+- On the CM4 carrier board soldering a [USB plug](https://pedalboard.github.io/pedalboard-hw-site/Datasheets/USB_A.pdf) to standard pin headers.
    ![cm4-usb](https://github.com/pedalboard/pedalboard-hw/blob/main/img/cm4-usb.png)
 
 ### HiFi Berry
