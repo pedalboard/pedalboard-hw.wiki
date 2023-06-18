@@ -5,7 +5,7 @@
 Please find a [shared list on DigiKey](https://www.digikey.ch/de/mylists/list/DJ3I9KG222) with the exact parts the design was tested with
 DigiKey might not be the cheapest supplier and not much time was spend search for the cheapest possible parts.
 
-The design is very modular, you can just build the MIDI part of the pedal or just the audio part. In addition, the power supply is also optional.
+The design is very modular, you can just build the MIDI part of the pedal or just the audio part. In addition, the power supply is also optional. The parts on the shared DigiKey list are tagged with the module (MIDI,AUDIO,PSU) to filter the list.
 
 ### Power supply
 
