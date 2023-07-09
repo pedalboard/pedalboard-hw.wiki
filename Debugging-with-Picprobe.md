@@ -9,6 +9,6 @@ But if you have a spare Pico board laying around it can also be used. You only n
 
 See the below picture for how to wire the pico-probe to the Raspberry Pi on pedalboard-hw
 
-![wiring picoprobe with rpi](img/debug-audio.png)
+![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-audio.png)
 
 ## Raspberry Pico with probe-run
