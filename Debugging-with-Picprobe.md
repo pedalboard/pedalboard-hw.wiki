@@ -30,6 +30,12 @@ screen /dev/cu.usbmodem2102 57600
 
 See the below picture for how to wire the pico-probe to the Raspberry Pico on pedalboard-hw
 
+| Pico Pin | Picoprobe Pin | Color  |
+|----------|---------------|--------|
+| GND      | 3 GND         | Black  |
+| SWCLK    | 4 SPIO SCK    | Yellow |
+| SWDIO    | 5 SPIO TX     | Green  |
+
 ![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-midi.png)
 
 
