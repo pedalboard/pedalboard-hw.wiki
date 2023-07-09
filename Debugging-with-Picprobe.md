@@ -11,6 +11,12 @@ If you have a CM4 without WLAN (or to initially enable WLAN on the CM4), you can
 
 See the below picture for how to wire the pico-probe to the CM4 on pedalboard-hw:
 
+| RPi Pin | Picoprobe Pin | Color  |
+|---------|---------------|--------|
+| 6 GND   | 8 GND         | Black  |
+| 8 TXD   | 7 UART RX     | Yellow |
+| 10 RXD  | 6 UART TX     | Green  |
+
 ![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-audio.png)
 
 
