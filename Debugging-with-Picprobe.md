@@ -19,3 +19,20 @@ screen /dev/cu.usbmodem2102 57600
 ```
 
 ## Raspberry Pico with probe-run
+
+See the below picture for how to wire the pico-probe to the Raspberry Pico on pedalboard-hw
+
+![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-midi.png)
+
+
+After connecting the USB to the picoprobe you can use it to run Rust code (e.g. the [pedalboard-midi project](https://github.com/pedalboard/pedalboard-midi)) directly by setting the cargo runner in `.cargo/config.toml` 
+
+```
+runner = "probe-run --chip RP2040"
+```
+
+and then calling
+
+```
+cargo run
+```
