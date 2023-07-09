@@ -5,9 +5,11 @@ There is a special [hardware](https://www.raspberrypi.com/products/debug-probe/)
 But if you have a spare Pico board laying around it can also be used. You only need to install the latest
 [picoprobe.uf2](https://github.com/raspberrypi/picoprobe/releases) and you are ready to go.
 
-## Raspberry Pi Serial communication
+## Raspberry Pi CM4 Serial communication
 
-See the below picture for how to wire the pico-probe to the Raspberry Pi on pedalboard-hw
+If you have a CM4 without WLAN (or to initially enable WLAN on the CM4), you can connect to the board using serial communication.
+
+See the below picture for how to wire the pico-probe to the CM4 on pedalboard-hw:
 
 ![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-audio.png)
 
