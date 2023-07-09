@@ -11,4 +11,11 @@ See the below picture for how to wire the pico-probe to the Raspberry Pi on peda
 
 ![wiring picoprobe with rpi](https://github.com/pedalboard/pedalboard-hw/blob/main/img/debug-audio.png)
 
+
+After connecting the USB to the picoprobe you can to the ELK Audio OS with the following command
+
+```
+screen /dev/cu.usbmodem2102 57600
+```
+
 ## Raspberry Pico with probe-run
