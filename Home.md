@@ -1,5 +1,7 @@
 # Build instructions V2.X
 
+Version 2 is easy to build with simple tools, because there are no SMD parts. 
+
 ## Getting the parts
 
 Please find a [shared list on DigiKey](https://www.digikey.ch/de/mylists/list/DJ3I9KG222/revision/89T9LHHN6M) with the exact parts the design was tested with
